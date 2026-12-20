@@ -1,0 +1,12 @@
+{
+  "name": "NEXORA - جهان آینده",
+  "short_name": "NEXORA",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b17",
+  "theme_color": "#080d1c",
+  "description": "فضایی برای یادگیری، فناوری و خلاقیت"
+}
